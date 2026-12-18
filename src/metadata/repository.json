@@ -1,0 +1,7 @@
+{
+  "kind": "adapter",
+  "purpose": "MMKV-backed local persistence adapter for Ankhorage applications.",
+  "schemaVersion": 1,
+  "summary": "MMKV-backed local persistence adapter for Ankhorage applications.",
+  "title": "Ankhorage Store MMKV"
+}
