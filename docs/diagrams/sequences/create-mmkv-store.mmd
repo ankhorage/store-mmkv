@@ -1,0 +1,8 @@
+sequenceDiagram
+  participant participant_createMMKV as createMMKV
+  participant participant_createMmkvStore as createMmkvStore
+  participant participant_openInstance as openInstance
+  participant_createMmkvStore->>participant_openInstance: openInstance()
+  participant_openInstance->>participant_createMMKV: createMMKV()
+  participant_createMMKV-->>participant_openInstance: return
+  participant_openInstance-->>participant_createMmkvStore: return

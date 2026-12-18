@@ -1,0 +1,16 @@
+graph TD
+  package__ankhorage_store_mmkv["Ankhorage Store MMKV"]
+  entrypoint_src_index_ts["src/index.ts"]
+  package__ankhorage_store_mmkv --> entrypoint_src_index_ts
+  module_src_features_local_persistence_adapters_createMmkvStore_ts["src/features/local-persistence/adapters/createMmkvStore.ts"]
+  package__ankhorage_store_mmkv -.-> module_src_features_local_persistence_adapters_createMmkvStore_ts
+  module_src_features_local_persistence_adapters_createMmkvStore_ts --> module_src_types_mmkv_ts
+  module_src_features_local_persistence_adapters_createMmkvStores_ts["src/features/local-persistence/adapters/createMmkvStores.ts"]
+  package__ankhorage_store_mmkv -.-> module_src_features_local_persistence_adapters_createMmkvStores_ts
+  module_src_features_local_persistence_adapters_createMmkvStores_ts --> module_src_features_local_persistence_adapters_createMmkvStore_ts
+  module_src_features_local_persistence_adapters_createMmkvStores_ts --> module_src_types_mmkv_ts
+  module_src_index_test_ts["src/index.test.ts"]
+  package__ankhorage_store_mmkv -.-> module_src_index_test_ts
+  module_src_index_ts["src/index.ts"]
+  module_src_types_mmkv_ts["src/types/mmkv.ts"]
+  package__ankhorage_store_mmkv -.-> module_src_types_mmkv_ts

@@ -1,0 +1,507 @@
+{
+  "packageName": "Ankhorage Store MMKV",
+  "packageId": "@ankhorage/store-mmkv",
+  "description": "MMKV-backed local persistence adapter for Ankhorage applications.",
+  "purpose": "MMKV-backed local persistence adapter for Ankhorage applications.",
+  "productDocumentation": null,
+  "collaborators": true,
+  "donation": {
+    "account": "ankhorage"
+  },
+  "badges": [
+    {
+      "id": "license",
+      "label": "license",
+      "value": "MIT",
+      "color": "2563eb"
+    },
+    {
+      "id": "npm",
+      "label": "npm",
+      "value": "v0.2.0",
+      "color": "cb3837"
+    },
+    {
+      "id": "runtime",
+      "label": "runtime",
+      "value": "bun",
+      "color": "f59e0b"
+    },
+    {
+      "id": "typescript",
+      "label": "typescript",
+      "value": "strict",
+      "color": "2563eb"
+    },
+    {
+      "id": "eslint",
+      "label": "eslint",
+      "value": "configured",
+      "color": "2563eb"
+    },
+    {
+      "id": "prettier",
+      "label": "prettier",
+      "value": "configured",
+      "color": "2563eb"
+    },
+    {
+      "id": "build",
+      "label": "build",
+      "value": "checked",
+      "color": "0a7f3f"
+    },
+    {
+      "id": "tests",
+      "label": "tests",
+      "value": "configured",
+      "color": "6f42c1"
+    },
+    {
+      "id": "docs",
+      "label": "paradox",
+      "value": "canonical",
+      "color": "0a7f3f"
+    }
+  ],
+  "usage": {
+    "packageName": "@ankhorage/store-mmkv",
+    "command": null
+  },
+  "usageEntries": [],
+  "exampleCount": 0,
+  "findings": [],
+  "config": null,
+  "entrypoints": [
+    "src/index.ts"
+  ],
+  "modules": [
+    {
+      "path": "src/features/local-persistence/adapters/createMmkvStore.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/types/mmkv.ts"
+      ],
+      "exports": [
+        "createMmkvStore"
+      ]
+    },
+    {
+      "path": "src/features/local-persistence/adapters/createMmkvStores.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "src/types/mmkv.ts"
+      ],
+      "exports": [
+        "createMmkvStores"
+      ]
+    },
+    {
+      "path": "src/index.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": []
+    },
+    {
+      "path": "src/index.ts",
+      "isEntrypoint": true,
+      "dependencies": [],
+      "exports": [
+        "createMmkvStore",
+        "createMmkvStores",
+        "MmkvStoreOptions",
+        "MmkvStores",
+        "MmkvStoresOptions"
+      ]
+    },
+    {
+      "path": "src/types/mmkv.ts",
+      "isEntrypoint": false,
+      "dependencies": [],
+      "exports": [
+        "MmkvStoreOptions",
+        "MmkvStores",
+        "MmkvStoresOptions"
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "name": "createMmkvStore",
+      "title": null,
+      "description": "Create an ordinary synchronous MMKV store without touching native code at module evaluation.",
+      "isReadme": false,
+      "see": [],
+      "security": [],
+      "kind": "function",
+      "modulePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+      "sourceLocation": {
+        "filePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "line": 10,
+        "column": 1
+      },
+      "exportPaths": [
+        "src/index.ts"
+      ],
+      "relatedSymbols": [
+        "MmkvStoreOptions"
+      ],
+      "signatures": [
+        {
+          "label": "(options: MmkvStoreOptions) => LocalStorePort",
+          "parameters": [
+            {
+              "name": "options",
+              "type": "MmkvStoreOptions",
+              "required": true,
+              "description": null
+            }
+          ],
+          "returnType": "LocalStorePort",
+          "returnDescription": null
+        }
+      ],
+      "members": [],
+      "structuredRows": []
+    },
+    {
+      "name": "createMmkvStores",
+      "title": null,
+      "description": "Create the named cache, settings, and state stores isolated under one explicit namespace.",
+      "isReadme": false,
+      "see": [],
+      "security": [],
+      "kind": "function",
+      "modulePath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+      "sourceLocation": {
+        "filePath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+        "line": 6,
+        "column": 1
+      },
+      "exportPaths": [
+        "src/index.ts"
+      ],
+      "relatedSymbols": [
+        "MmkvStores",
+        "MmkvStoresOptions"
+      ],
+      "signatures": [
+        {
+          "label": "(options: MmkvStoresOptions) => MmkvStores",
+          "parameters": [
+            {
+              "name": "options",
+              "type": "MmkvStoresOptions",
+              "required": true,
+              "description": null
+            }
+          ],
+          "returnType": "MmkvStores",
+          "returnDescription": null
+        }
+      ],
+      "members": [],
+      "structuredRows": []
+    },
+    {
+      "name": "MmkvStoreOptions",
+      "title": null,
+      "description": null,
+      "isReadme": false,
+      "see": [],
+      "security": [],
+      "kind": "type",
+      "modulePath": "src/types/mmkv.ts",
+      "sourceLocation": {
+        "filePath": "src/types/mmkv.ts",
+        "line": 4,
+        "column": 1
+      },
+      "exportPaths": [
+        "src/index.ts"
+      ],
+      "relatedSymbols": [],
+      "signatures": [],
+      "members": [
+        {
+          "name": "id",
+          "kind": "property",
+          "type": "string",
+          "required": true,
+          "description": null
+        }
+      ],
+      "structuredRows": []
+    },
+    {
+      "name": "MmkvStores",
+      "title": null,
+      "description": null,
+      "isReadme": false,
+      "see": [],
+      "security": [],
+      "kind": "type",
+      "modulePath": "src/types/mmkv.ts",
+      "sourceLocation": {
+        "filePath": "src/types/mmkv.ts",
+        "line": 16,
+        "column": 1
+      },
+      "exportPaths": [
+        "src/index.ts"
+      ],
+      "relatedSymbols": [],
+      "signatures": [],
+      "members": [
+        {
+          "name": "cache",
+          "kind": "property",
+          "type": "LocalStorePort",
+          "required": true,
+          "description": null
+        },
+        {
+          "name": "settings",
+          "kind": "property",
+          "type": "LocalStorePort",
+          "required": true,
+          "description": null
+        },
+        {
+          "name": "state",
+          "kind": "property",
+          "type": "LocalStorePort",
+          "required": true,
+          "description": null
+        }
+      ],
+      "structuredRows": []
+    },
+    {
+      "name": "MmkvStoresOptions",
+      "title": null,
+      "description": null,
+      "isReadme": false,
+      "see": [],
+      "security": [],
+      "kind": "type",
+      "modulePath": "src/types/mmkv.ts",
+      "sourceLocation": {
+        "filePath": "src/types/mmkv.ts",
+        "line": 10,
+        "column": 1
+      },
+      "exportPaths": [
+        "src/index.ts"
+      ],
+      "relatedSymbols": [],
+      "signatures": [],
+      "members": [
+        {
+          "name": "namespace",
+          "kind": "property",
+          "type": "string",
+          "required": true,
+          "description": null
+        }
+      ],
+      "structuredRows": []
+    }
+  ],
+  "components": [],
+  "sourceFunctions": [
+    {
+      "name": "createMmkvStore",
+      "description": "Create an ordinary synchronous MMKV store without touching native code at module evaluation.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "line": 10,
+        "column": 1
+      }
+    },
+    {
+      "name": "openInstance",
+      "description": "Open the named MMKV instance once and record whether native storage is available.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "line": 27,
+        "column": 1
+      }
+    },
+    {
+      "name": "runOperation",
+      "description": "Run one synchronous MMKV operation and normalize failures without leaking keys or values.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "line": 36,
+        "column": 1
+      }
+    },
+    {
+      "name": "createMmkvStores",
+      "description": "Create the named cache, settings, and state stores isolated under one explicit namespace.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+        "line": 6,
+        "column": 1
+      }
+    }
+  ],
+  "sequenceScenarios": [
+    {
+      "kind": "export",
+      "name": "createMmkvStore",
+      "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+      "symbolName": "createMmkvStore",
+      "description": "Create an ordinary synchronous MMKV store without touching native code at module evaluation.",
+      "isReadme": false
+    },
+    {
+      "kind": "export",
+      "name": "createMmkvStores",
+      "sourcePath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+      "symbolName": "createMmkvStores",
+      "description": "Create the named cache, settings, and state stores isolated under one explicit namespace.",
+      "isReadme": false
+    }
+  ],
+  "graphs": {
+    "imports": [
+      {
+        "fromPath": "src/index.ts",
+        "toPath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "sourcePath": "src/index.ts"
+      },
+      {
+        "fromPath": "src/index.ts",
+        "toPath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+        "sourcePath": "src/index.ts"
+      },
+      {
+        "fromPath": "src/index.ts",
+        "toPath": "src/types/mmkv.ts",
+        "sourcePath": "src/index.ts"
+      },
+      {
+        "fromPath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "toPath": "src/types/mmkv.ts",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromPath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+        "toPath": "src/types/mmkv.ts",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStores.ts"
+      },
+      {
+        "fromPath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+        "toPath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStores.ts"
+      }
+    ],
+    "calls": [
+      {
+        "fromSymbol": "src/index.test.ts",
+        "toSymbol": "test",
+        "callExpression": "test",
+        "sourcePath": "src/index.test.ts"
+      },
+      {
+        "fromSymbol": "src/index.test.ts",
+        "toSymbol": "createMmkvStore",
+        "callExpression": "createMmkvStore",
+        "sourcePath": "src/index.test.ts"
+      },
+      {
+        "fromSymbol": "src/index.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/index.test.ts"
+      },
+      {
+        "fromSymbol": "src/index.test.ts",
+        "toSymbol": "createMmkvStores",
+        "callExpression": "createMmkvStores",
+        "sourcePath": "src/index.test.ts"
+      },
+      {
+        "fromSymbol": "createMmkvStore",
+        "toSymbol": "openInstance",
+        "callExpression": "openInstance",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "read",
+        "toSymbol": "runOperation",
+        "callExpression": "runOperation",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "remove",
+        "toSymbol": "runOperation",
+        "callExpression": "runOperation",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "write",
+        "toSymbol": "runOperation",
+        "callExpression": "runOperation",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "openInstance",
+        "toSymbol": "createMMKV",
+        "callExpression": "createMMKV",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "runOperation",
+        "toSymbol": "operation",
+        "callExpression": "operation",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "createMmkvStores",
+        "toSymbol": "createMmkvStore",
+        "callExpression": "createMmkvStore",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStores.ts"
+      }
+    ],
+    "typeReferences": [
+      {
+        "fromSymbol": "createMmkvStore",
+        "toType": "LocalStorePort",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "createMmkvStore",
+        "toType": "MmkvStoreOptions",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStore.ts"
+      },
+      {
+        "fromSymbol": "createMmkvStores",
+        "toType": "MmkvStores",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStores.ts"
+      },
+      {
+        "fromSymbol": "createMmkvStores",
+        "toType": "MmkvStoresOptions",
+        "sourcePath": "src/features/local-persistence/adapters/createMmkvStores.ts"
+      },
+      {
+        "fromSymbol": "MmkvStores",
+        "toType": "LocalStorePort",
+        "sourcePath": "src/types/mmkv.ts"
+      }
+    ],
+    "componentComposition": []
+  }
+}

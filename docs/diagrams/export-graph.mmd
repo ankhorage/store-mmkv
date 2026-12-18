@@ -1,0 +1,19 @@
+graph LR
+  module_src_features_local_persistence_adapters_createMmkvStore_ts["src/features/local-persistence/adapters/createMmkvStore.ts"]
+  module_src_features_local_persistence_adapters_createMmkvStores_ts["src/features/local-persistence/adapters/createMmkvStores.ts"]
+  module_src_index_test_ts["src/index.test.ts"]
+  module_src_index_ts["src/index.ts"]
+  module_src_types_mmkv_ts["src/types/mmkv.ts"]
+  export_createMmkvStore["createMmkvStore"]
+  module_src_features_local_persistence_adapters_createMmkvStore_ts --> export_createMmkvStore
+  export_createMmkvStore -.-> export_MmkvStoreOptions
+  export_createMmkvStores["createMmkvStores"]
+  module_src_features_local_persistence_adapters_createMmkvStores_ts --> export_createMmkvStores
+  export_createMmkvStores -.-> export_MmkvStores
+  export_createMmkvStores -.-> export_MmkvStoresOptions
+  export_MmkvStoreOptions["MmkvStoreOptions"]
+  module_src_types_mmkv_ts --> export_MmkvStoreOptions
+  export_MmkvStores["MmkvStores"]
+  module_src_types_mmkv_ts --> export_MmkvStores
+  export_MmkvStoresOptions["MmkvStoresOptions"]
+  module_src_types_mmkv_ts --> export_MmkvStoresOptions

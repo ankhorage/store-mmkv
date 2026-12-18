@@ -1,0 +1,183 @@
+[
+  {
+    "name": "createMmkvStore",
+    "title": null,
+    "description": "Create an ordinary synchronous MMKV store without touching native code at module evaluation.",
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "function",
+    "modulePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/adapters/createMmkvStore.ts",
+      "line": 10,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "MmkvStoreOptions"
+    ],
+    "signatures": [
+      {
+        "label": "(options: MmkvStoreOptions) => LocalStorePort",
+        "parameters": [
+          {
+            "name": "options",
+            "type": "MmkvStoreOptions",
+            "required": true,
+            "description": null
+          }
+        ],
+        "returnType": "LocalStorePort",
+        "returnDescription": null
+      }
+    ],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "createMmkvStores",
+    "title": null,
+    "description": "Create the named cache, settings, and state stores isolated under one explicit namespace.",
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "function",
+    "modulePath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+    "sourceLocation": {
+      "filePath": "src/features/local-persistence/adapters/createMmkvStores.ts",
+      "line": 6,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "MmkvStores",
+      "MmkvStoresOptions"
+    ],
+    "signatures": [
+      {
+        "label": "(options: MmkvStoresOptions) => MmkvStores",
+        "parameters": [
+          {
+            "name": "options",
+            "type": "MmkvStoresOptions",
+            "required": true,
+            "description": null
+          }
+        ],
+        "returnType": "MmkvStores",
+        "returnDescription": null
+      }
+    ],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "MmkvStoreOptions",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/types/mmkv.ts",
+    "sourceLocation": {
+      "filePath": "src/types/mmkv.ts",
+      "line": 4,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [
+      {
+        "name": "id",
+        "kind": "property",
+        "type": "string",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "MmkvStores",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/types/mmkv.ts",
+    "sourceLocation": {
+      "filePath": "src/types/mmkv.ts",
+      "line": 16,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [
+      {
+        "name": "cache",
+        "kind": "property",
+        "type": "LocalStorePort",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "settings",
+        "kind": "property",
+        "type": "LocalStorePort",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "state",
+        "kind": "property",
+        "type": "LocalStorePort",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "MmkvStoresOptions",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/types/mmkv.ts",
+    "sourceLocation": {
+      "filePath": "src/types/mmkv.ts",
+      "line": 10,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [
+      {
+        "name": "namespace",
+        "kind": "property",
+        "type": "string",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  }
+]
