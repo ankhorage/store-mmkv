@@ -27,6 +27,7 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
+      "react-native": "./dist/index.js",
       "default": "./dist/index.js"
     }
   },
@@ -54,7 +55,10 @@
     "@ankhorage/store": "^0.2.0"
   },
   "peerDependencies": {
-    "react-native-mmkv": "^4.3.2"
+    "react": "19.2.3 || 19.3.0 || 19.3",
+    "react-native": "0.86.x || 0.87.x || 0.88.x",
+    "react-native-mmkv": "^4.3.2",
+    "react-native-nitro-modules": "^0.37.2"
   },
   "devDependencies": {
     "@ankhorage/devtools": "^3.4.5",
