@@ -48,9 +48,9 @@ test('isolates named state, settings, and cache stores by namespace', () => {
   const first = createMmkvStores({ namespace: 'app.account-1' });
   const second = createMmkvStores({ namespace: 'app.account-2' });
 
-  first.state.write('key', 'state');
-  first.settings.write('key', 'settings');
-  first.cache.write('key', 'cache');
+  void first.state.write('key', 'state');
+  void first.settings.write('key', 'settings');
+  void first.cache.write('key', 'cache');
 
   expect(first.state.read('key')).toEqual({ data: 'state', ok: true });
   expect(first.settings.read('key')).toEqual({ data: 'settings', ok: true });

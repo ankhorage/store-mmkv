@@ -1,11 +1,10 @@
-import type { LocalStoreErrorCode, LocalStorePort, LocalStoreResult } from '@ankhorage/store';
 import { createMMKV, type MMKV } from 'react-native-mmkv';
+
+import type { LocalStoreErrorCode, LocalStorePort, LocalStoreResult } from '@ankhorage/store';
 
 import type { MmkvStoreOptions } from '../../../types/mmkv.js';
 
-type OpenedInstance =
-  | { readonly instance: MMKV; readonly ok: true }
-  | { readonly ok: false };
+type OpenedInstance = { readonly instance: MMKV; readonly ok: true } | { readonly ok: false };
 
 /*** Create an ordinary synchronous MMKV store without touching native code at module evaluation. */
 export function createMmkvStore(options: MmkvStoreOptions): LocalStorePort {
